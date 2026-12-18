@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: egress-check-service
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: SERVICE_TOKEN
+        sync: false
